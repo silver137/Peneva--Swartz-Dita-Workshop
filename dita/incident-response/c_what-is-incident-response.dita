@@ -1,14 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
-"concept.dtd">
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
 <concept id="c_what-is-incident-response">
- <title>Ransomware</title>
- <shortdesc>Ransomware is a harmful software cyber actors use to block access to your files and steal data unless receiving some form of ransom.</shortdesc>
+  <title>What Is Incident Response?</title>
+  <shortdesc>Incident response is a structured process that organizations use to detect, contain, investigate, and recover from cybersecurity events while minimizing damage and downtime.</shortdesc>
   <prolog>
-    <author>Spencer Davis</author>
+    <author>Denitsa Peneva</author>
     <copyright>
       <copyryear year="2026"/>
       <copyrholder>NC State University</copyrholder>
     </copyright>
   </prolog>
-  </concept>
+  <conbody>
+    <p>A cybersecurity incident is any event that threatens the confidentiality, integrity, or availability of university systems, networks, or data—such as unauthorized account access, phishing compromises, malware infections, or data exposure. Incident response provides a coordinated framework so security teams and end users can act quickly when a suspected incident occurs.</p>
+
+    <section>
+      <title>Phases of the Incident Response Lifecycle</title>
+      <p>Following industry frameworks such as the National Institute of Standards and Technology (NIST) incident handling guidelines, incident response typically progresses through four core phases:</p>
+      <dl>
+        <dlentry>
+          <dt>Preparation</dt>
+          <dd>Establishing security policies, monitoring tools, user training, and reporting channels—such as the NC State Help Desk—before an incident happens.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Detection and Analysis</dt>
+          <dd>Identifying suspicious activity through system alerts or user reports, verifying whether a security incident has occurred, and assessing its scope and severity.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Containment, Eradication, and Recovery</dt>
+          <dd>Isolating affected accounts or devices to stop further spread, removing malicious software or unauthorized access, and safely restoring normal university operations.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Post-Incident Activity</dt>
+          <dd>Reviewing what caused the incident, documenting lessons learned, and updating defenses to prevent similar events in the future.</dd>
+        </dlentry>
+      </dl>
+    </section>
+
+    <section>
+      <title>Your Role in Incident Response at NC State</title>
+      <p>Effective incident response depends on early reporting from students, faculty, and staff. If you notice unusual account activity, suspicious emails, or unexpected device behavior, report it immediately to the NC State Help Desk rather than attempting to investigate or wipe affected systems on your own, as preserving device logs helps security analysts trace the attack.</p>
+    </section>
+  </conbody>
+</concept>
