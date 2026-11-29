@@ -36,7 +36,7 @@
         </info>
       </step>
       <step>
-        <cmd>Open <keyword>Cisco Secure Client</keyword> from the <wintitle>Start Menu</wintitle> (Windows) or <wintitle>Finder</wintitle> (macOS) to verify that the application launches properly.</cmd>
+        <cmd>Open <keyword>Cisco Secure Client</keyword> from the <uicontrol>Start Menu</uicontrol> (Windows) or <uicontrol>Finder</uicontrol> (macOS) to verify that the application launches properly.</cmd>
       </step>
     </steps>
     <result>
