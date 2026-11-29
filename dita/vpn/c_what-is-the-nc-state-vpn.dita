@@ -2,7 +2,7 @@
 <!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
 <concept id="c_what-is-the-nc-state-vpn">
   <title>What is the NC State VPN</title>
-  <shortdesc>What is NC State's VPN service and how do you securely access internal campus resources from off-campus locations using Cisco Secure Client.</shortdesc>
+  <shortdesc>The NC State Virtual Private Network (VPN) service provides secure off-campus access to internal university resources using Cisco Secure Client.</shortdesc>
   <prolog>
     <author>Denitsa Peneva</author>
     <copyright>
