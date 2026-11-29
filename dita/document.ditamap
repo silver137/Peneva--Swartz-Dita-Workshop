@@ -25,7 +25,6 @@
       <topicref href="password-management/c_what-is-a-password-manager.dita" type="concept"/>
       <topicref href="password-management/t_how-to-follow-nc-state-password-guidelines.dita" type="task"/>
       <topicref href="password-management/t_how-to-change-unity-password.dita" type="task"/>
-      <topicref href="password-management/r_see-also-password-security-best-practices.dita" type="reference"/>
       <topicref href="password-management/r_see-also-password-policy-guidelines.dita" type="reference" audience="staff faculty"/>
     </topichead>
 
@@ -151,7 +150,6 @@
         <topicref href="password-management/t_how-to-change-unity-password.dita" type="task"/>
       </relcell>
       <relcell>
-        <topicref href="password-management/r_see-also-password-security-best-practices.dita" type="reference"/>
         <topicref href="password-management/r_see-also-password-policy-guidelines.dita" type="reference" audience="staff faculty"/>
       </relcell>
     </relrow>
