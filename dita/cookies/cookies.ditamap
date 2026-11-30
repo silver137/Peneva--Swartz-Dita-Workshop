@@ -6,8 +6,8 @@
     <shortdesc>What browser cookies are, types of cookies, how Google services use cookies, and how to clear browser cache and cookies.</shortdesc>
   </topicmeta>
   <topicref href="c_what-are-cookies.dita" type="concept"/>
-  <topicref href="c_types-of-cookies.dita" type="concept"/>
-  <topicref href="c_how-google-uses-cookies.dita" type="concept"/>
+  <topicref href="c_what-are-types-of-cookies.dita" type="concept"/>
+  <topicref href="c_what-are-google-cookies.dita" type="concept"/>
   <topicref href="t_how-to-clear-cookies-and-cache.dita" type="task"/>
-  <topicref href="r_clear-cookies-and-cache-links.dita" type="reference"/>
+  <topicref href="r_see-also-clear-cookies-and-cache-links.dita" type="reference"/>
 </map>

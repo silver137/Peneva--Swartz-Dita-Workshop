@@ -7,6 +7,6 @@
   </topicmeta>
   <topicref href="c_what-is-network-security.dita" type="concept"/>
   <topicref href="t_how-to-stay-safe-on-networks.dita" type="task"/>
-  <topicref href="t_report-an-incident-network-security.dita" type="task"/>
-  <topicref href="r_ncsu-security-links.dita" type="reference"/>
+  <topicref href="t_how-to-report-an-incident-network-security.dita" type="task"/>
+  <topicref href="r_see-also-ncsu-security-links.dita" type="reference"/>
 </map>

@@ -43,7 +43,7 @@
     <topichead navtitle="Phishing">
       <topicref href="phishing/c_what-is-phishing.dita" type="concept"/>
       <topicref href="phishing/c_what-are-nc-state-phishing-scams.dita" type="concept"/>
-      <topicref href="phishing/c_phishing-prevention.dita" type="concept"/>
+      <topicref href="phishing/c_what-is-phishing-prevention.dita" type="concept"/>
       <topicref href="phishing/t_how-to-identify-phishing-attempts.dita" type="task"/>
       <topicref href="phishing/t_how-to-report-phishing-email.dita" type="task"/>
       <topicref href="phishing/r_see-also-reporting-cyber-incidents.dita" type="reference" audience="staff faculty"/>
@@ -51,7 +51,7 @@
 
     <topichead navtitle="Ransomware">
       <topicref href="ransomware/c_what-is-ransomware.dita" type="concept"/>
-      <topicref href="ransomware/c_types-of-ransomware.dita" type="concept"/>
+      <topicref href="ransomware/c_what-are-types-of-ransomware.dita" type="concept"/>
       <topicref href="ransomware/r_see-also-supplemental-ransomware-info.dita" type="reference"/>
       <topicref href="ransomware/r_see-also-ransomware-protection-software.dita" type="reference"/>
     </topichead>
@@ -64,9 +64,9 @@
 
     <topichead navtitle="Incident Response">
       <topicref href="incident-response/c_what-is-incident-response.dita" type="concept"/>
-      <topicref href="incident-response/c_types-of-incidents.dita" type="concept"/>
-      <topicref href="incident-response/t_report-an-incident.dita" type="task"/>
-      <topicref href="incident-response/r_incident-response-technologies.dita" type="reference" audience="staff"/>
+      <topicref href="incident-response/c_what-are-types-of-incidents.dita" type="concept"/>
+      <topicref href="incident-response/t_how-to-report-an-incident.dita" type="task"/>
+      <topicref href="incident-response/r_see-also-incident-response-technologies.dita" type="reference" audience="staff"/>
     </topichead>
 
     <topichead navtitle="Security Alerts and Alert Fatigue">
@@ -83,8 +83,8 @@
     <topichead navtitle="Network Security">
       <topicref href="network-security/c_what-is-network-security.dita" type="concept"/>
       <topicref href="network-security/t_how-to-stay-safe-on-networks.dita" type="task"/>
-      <topicref href="network-security/t_report-an-incident-network-security.dita" type="task"/>
-      <topicref href="network-security/r_ncsu-security-links.dita" type="reference"/>
+      <topicref href="network-security/t_how-to-report-an-incident-network-security.dita" type="task"/>
+      <topicref href="network-security/r_see-also-ncsu-security-links.dita" type="reference"/>
     </topichead>
 
     <topichead navtitle="Software Updates">
@@ -97,20 +97,20 @@
 
     <topichead navtitle="Browser Cookies and Cache">
       <topicref href="cookies/c_what-are-cookies.dita" type="concept"/>
-      <topicref href="cookies/c_types-of-cookies.dita" type="concept"/>
-      <topicref href="cookies/c_how-google-uses-cookies.dita" type="concept"/>
+      <topicref href="cookies/c_what-are-types-of-cookies.dita" type="concept"/>
+      <topicref href="cookies/c_what-are-google-cookies.dita" type="concept"/>
       <topicref href="cookies/t_how-to-clear-cookies-and-cache.dita" type="task"/>
-      <topicref href="cookies/r_clear-cookies-and-cache-links.dita" type="reference"/>
+      <topicref href="cookies/r_see-also-clear-cookies-and-cache-links.dita" type="reference"/>
     </topichead>
 
     <topichead navtitle="Browser Autofill Settings">
       <topicref href="autofill-information/c_what-is-autofill.dita" type="concept"/>
-      <topicref href="autofill-information/c_autofill-best-practices.dita" type="concept"/>
-      <topicref href="autofill-information/t_access-autofill-settings.dita" type="task"/>
-      <topicref href="autofill-information/t_change-autofill-information.dita" type="task"/>
-      <topicref href="autofill-information/t_delete-autofill-information.dita" type="task"/>
-      <topicref href="autofill-information/t_fix-autofill-issues.dita" type="task"/>
-      <topicref href="autofill-information/r_autofill-links.dita" type="reference"/>
+      <topicref href="autofill-information/c_what-are-autofill-best-practices.dita" type="concept"/>
+      <topicref href="autofill-information/t_how-to-access-autofill-settings.dita" type="task"/>
+      <topicref href="autofill-information/t_how-to-change-autofill-information.dita" type="task"/>
+      <topicref href="autofill-information/t_how-to-delete-autofill-information.dita" type="task"/>
+      <topicref href="autofill-information/t_how-to-fix-autofill-issues.dita" type="task"/>
+      <topicref href="autofill-information/r_see-also-autofill-links.dita" type="reference"/>
     </topichead>
   </topichead>
 
@@ -175,9 +175,9 @@
       <relcell>
         <topicref href="phishing/c_what-is-phishing.dita" type="concept"/>
         <topicref href="phishing/c_what-are-nc-state-phishing-scams.dita" type="concept"/>
-        <topicref href="phishing/c_phishing-prevention.dita" type="concept"/>
+        <topicref href="phishing/c_what-is-phishing-prevention.dita" type="concept"/>
         <topicref href="ransomware/c_what-is-ransomware.dita" type="concept"/>
-        <topicref href="ransomware/c_types-of-ransomware.dita" type="concept"/>
+        <topicref href="ransomware/c_what-are-types-of-ransomware.dita" type="concept"/>
       </relcell>
       <relcell>
         <topicref href="phishing/t_how-to-identify-phishing-attempts.dita" type="task"/>
@@ -194,18 +194,18 @@
     <relrow>
       <relcell>
         <topicref href="incident-response/c_what-is-incident-response.dita" type="concept"/>
-        <topicref href="incident-response/c_types-of-incidents.dita" type="concept"/>
+        <topicref href="incident-response/c_what-are-types-of-incidents.dita" type="concept"/>
         <topicref href="data-breach/c_what-is-a-data-breach.dita" type="concept"/>
       </relcell>
       <relcell>
-        <topicref href="incident-response/t_report-an-incident.dita" type="task"/>
+        <topicref href="incident-response/t_how-to-report-an-incident.dita" type="task"/>
         <topicref href="phishing/t_how-to-identify-phishing-attempts.dita" type="task"/>
       </relcell>
       <relcell>
         <topicref href="data-breach/r_see-also-data-breach-examples.dita" type="reference"/>
         <topicref href="data-breach/r_see-also-campus-data-security-training.dita" type="reference"/>
         <topicref href="phishing/r_see-also-reporting-cyber-incidents.dita" type="reference" audience="staff faculty"/>
-        <topicref href="incident-response/r_incident-response-technologies.dita" type="reference" audience="staff"/>
+        <topicref href="incident-response/r_see-also-incident-response-technologies.dita" type="reference" audience="staff"/>
       </relcell>
     </relrow>
 
@@ -231,10 +231,10 @@
       </relcell>
       <relcell>
         <topicref href="network-security/t_how-to-stay-safe-on-networks.dita" type="task"/>
-        <topicref href="network-security/t_report-an-incident-network-security.dita" type="task"/>
+        <topicref href="network-security/t_how-to-report-an-incident-network-security.dita" type="task"/>
       </relcell>
       <relcell>
-        <topicref href="network-security/r_ncsu-security-links.dita" type="reference"/>
+        <topicref href="network-security/r_see-also-ncsu-security-links.dita" type="reference"/>
       </relcell>
     </relrow>
 
@@ -257,14 +257,14 @@
     <relrow>
       <relcell>
         <topicref href="cookies/c_what-are-cookies.dita" type="concept"/>
-        <topicref href="cookies/c_types-of-cookies.dita" type="concept"/>
-        <topicref href="cookies/c_how-google-uses-cookies.dita" type="concept"/>
+        <topicref href="cookies/c_what-are-types-of-cookies.dita" type="concept"/>
+        <topicref href="cookies/c_what-are-google-cookies.dita" type="concept"/>
       </relcell>
       <relcell>
         <topicref href="cookies/t_how-to-clear-cookies-and-cache.dita" type="task"/>
       </relcell>
       <relcell>
-        <topicref href="cookies/r_clear-cookies-and-cache-links.dita" type="reference"/>
+        <topicref href="cookies/r_see-also-clear-cookies-and-cache-links.dita" type="reference"/>
       </relcell>
     </relrow>
 
@@ -272,17 +272,17 @@
     <relrow>
       <relcell>
         <topicref href="autofill-information/c_what-is-autofill.dita" type="concept"/>
-        <topicref href="autofill-information/c_autofill-best-practices.dita" type="concept"/>
+        <topicref href="autofill-information/c_what-are-autofill-best-practices.dita" type="concept"/>
         <topicref href="password-management/c_what-is-a-password-manager.dita" type="concept" linking="sourceonly"/>
       </relcell>
       <relcell>
-        <topicref href="autofill-information/t_access-autofill-settings.dita" type="task"/>
-        <topicref href="autofill-information/t_change-autofill-information.dita" type="task"/>
-        <topicref href="autofill-information/t_delete-autofill-information.dita" type="task"/>
-        <topicref href="autofill-information/t_fix-autofill-issues.dita" type="task"/>
+        <topicref href="autofill-information/t_how-to-access-autofill-settings.dita" type="task"/>
+        <topicref href="autofill-information/t_how-to-change-autofill-information.dita" type="task"/>
+        <topicref href="autofill-information/t_how-to-delete-autofill-information.dita" type="task"/>
+        <topicref href="autofill-information/t_how-to-fix-autofill-issues.dita" type="task"/>
       </relcell>
       <relcell>
-        <topicref href="autofill-information/r_autofill-links.dita" type="reference"/>
+        <topicref href="autofill-information/r_see-also-autofill-links.dita" type="reference"/>
       </relcell>
     </relrow>
   </reltable>

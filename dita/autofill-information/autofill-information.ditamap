@@ -6,10 +6,10 @@
     <shortdesc>What autofill is, best practices, and how to access, change, and delete autofill information across browsers.</shortdesc>
   </topicmeta>
   <topicref href="c_what-is-autofill.dita" type="concept"/>
-  <topicref href="c_autofill-best-practices.dita" type="concept"/>
-  <topicref href="t_access-autofill-settings.dita" type="task"/>
-  <topicref href="t_change-autofill-information.dita" type="task"/>
-  <topicref href="t_delete-autofill-information.dita" type="task"/>
-  <topicref href="t_fix-autofill-issues.dita" type="task"/>
-  <topicref href="r_autofill-links.dita" type="reference"/>
+  <topicref href="c_what-are-autofill-best-practices.dita" type="concept"/>
+  <topicref href="t_how-to-access-autofill-settings.dita" type="task"/>
+  <topicref href="t_how-to-change-autofill-information.dita" type="task"/>
+  <topicref href="t_how-to-delete-autofill-information.dita" type="task"/>
+  <topicref href="t_how-to-fix-autofill-issues.dita" type="task"/>
+  <topicref href="r_see-also-autofill-links.dita" type="reference"/>
 </map>
