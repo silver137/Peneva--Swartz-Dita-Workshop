@@ -39,7 +39,7 @@
           </menucascade>.</cmd>
       </step>
     </steps>
-
+    <postreq>
     <p>You can manage your autofill information for forms like:</p>
 
     <ul>
@@ -53,5 +53,6 @@
 
       <li>Travel</li>
     </ul>
+    </postreq>
   </taskbody>
 </task>
