@@ -4,11 +4,11 @@
   <title>What Is Phishing?</title>
   <shortdesc>Phishing is a social engineering attack in which criminals impersonate trusted people or organizations to steal credentials, financial data, or university information.</shortdesc>
   <prolog>
-    <metadata>
-      <audience type="other" othertype="students"/>
-      <audience type="other" othertype="staff"/>
-      <audience type="other" othertype="faculty"/>
-    </metadata>
+    <author>Denitsa Peneva</author>
+    <copyright>
+      <copyryear year="2026"/>
+      <copyrholder>Cybersecurity and Infrastructure Security Agency</copyrholder>
+    </copyright>
   </prolog>
   <conbody>
     <p>According to the Cybersecurity and Infrastructure Security Agency (CISA) and the National Institute of Standards and Technology (NIST), <b>phishing</b> uses deceptive emails, text messages, phone calls, or shared documents to trick recipients into clicking malicious links, opening infected attachments, or revealing sensitive information such as Unity passwords and Duo two-factor authentication (2FA) codes.</p>

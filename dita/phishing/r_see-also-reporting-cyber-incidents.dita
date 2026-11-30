@@ -4,11 +4,11 @@
   <title>Phishing and Cyber Incident Reporting Resources</title>
   <shortdesc>Official NC State OIT, CISA, and NIST contacts and reference links for reporting phishing and cybersecurity incidents.</shortdesc>
   <prolog>
-    <metadata>
-      <audience type="other" othertype="students"/>
-      <audience type="other" othertype="staff"/>
-      <audience type="other" othertype="faculty"/>
-    </metadata>
+    <author>Denitsa Peneva</author>
+    <copyright>
+      <copyryear year="2026"/>
+      <copyrholder>Cybersecurity and Infrastructure Security Agency</copyrholder>
+    </copyright>
   </prolog>
   <refbody>
     <section>
