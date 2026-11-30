@@ -82,7 +82,6 @@
   <topichead navtitle="Device, Browser, and Network Protection">
     <topichead navtitle="Network Security">
       <topicref href="network-security/c_what-is-network-security.dita" type="concept"/>
-      <topicref href="network-security/c_report-an-incident-network-security.dita" type="concept"/>
       <topicref href="network-security/t_how-to-stay-safe-on-networks.dita" type="task"/>
       <topicref href="network-security/t_report-an-incident-network-security.dita" type="task"/>
       <topicref href="network-security/r_ncsu-security-links.dita" type="reference"/>
