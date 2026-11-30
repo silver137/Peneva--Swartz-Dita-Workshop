@@ -1,16 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
-"concept.dtd">
-<concept id="r_incident-response-technologies">
-  <title>Types of Incidents</title>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN"
+"reference.dtd">
+<reference id="r_incident-response-technologies">
+  <title>Incident Response Technologies</title>
 
-  <shortdesc>Possible incidents that need to be reported.</shortdesc>
+  <shortdesc>Types of incident response technologies that can be used to fix a cybersecurity issue.</shortdesc>
 
   <prolog>
-    <author>Makayla Muñoz</author>
+    <author>Makayla Muñoz/Gemini</author>
     <copyright>
       <copyryear year="2026"/>
-      <copyrholder>NC State University</copyrholder>
+      <copyrholder>IBM</copyrholder>
     </copyright>
   </prolog>
-</concept>
+  <refbody>
+    <section><title>Incident Response Tools</title>
+    <p>Some of the most commonly used tools for responding to cybersecurity incidents include:</p> <simpletable>
+        <sthead>
+          <stentry>Tool</stentry>
+
+          <stentry>Description</stentry>
+
+          <stentry>Link</stentry>
+        </sthead>
+
+        <strow>
+          <stentry>ASM (Attack Surface Management)</stentry>
+
+          <stentry>ASM tools scan for and track weak spots and entry points across everything connected to the university's digital footprint. They can find forgotten or unmonitored systems and show how different pieces of technology connect to one another.</stentry>
+
+          <stentry><xref format="html"
+          href="https://www.ibm.com/think/topics/attack-surface-management"
+          scope="external">ASM</xref></stentry>
+        </strow>
+
+        <strow>
+          <stentry>EDR (Endpoint Detection and Response)</stentry>
+
+          <stentry>EDR is software that helps protect laptops, desktops, servers, and other devices when threats slip past traditional antivirus tools. It watches device activity around the clock, spots suspicious behavior as it happens, and can step in automatically to stop or limit harm.</stentry>
+
+          <stentry><xref format="html"
+          href="https://www.ibm.com/think/topics/edr"
+          scope="external">EDR</xref></stentry>
+        </strow>
+
+        <strow>
+          <stentry>SIEM (Security Information and Event Management)</stentry>
+
+          <stentry>SIEM gathers security alerts and logs from many different systems such as firewalls, scanning tools, and threat reports, and looks for patterns across them. It helps security teams cut through constant noise and alert fatigue by highlighting signs of real trouble amid thousands of routine notifications.</stentry>
+          
+          <stentry><xref format="html"
+          href="https://www.ibm.com/think/topics/siem"
+          scope="external">SIEM</xref></stentry>
+        </strow>
+
+        <strow>
+          <stentry>SOAR (Security Orchestration, Automation and Response)</stentry>
+
+          <stentry>SOAR lets security teams build step-by-step response plans that connect different security tools when an incident happens. It can also automate routine parts of those plans so teams can respond faster.</stentry>
+          
+          <stentry><xref format="html"
+          href="https://www.ibm.com/think/topics/security-orchestration-automation-response"
+          scope="external">SOAR</xref></stentry>
+        </strow>
+
+        <strow>
+          <stentry>UEBA (User and Entity Behavior Analytics)</stentry>
+
+          <stentry>UEBA uses pattern tracking and machine learning to spot unusual, risky activity from users or devices. It is especially helpful for catching insider threats or attackers using stolen login details, since their activity can look normal at first glance. Many SIEM, EDR, and XDR tools include UEBA features.</stentry>
+          
+          <stentry><xref format="html"
+          href="https://www.ibm.com/think/topics/ueba"
+          scope="external">UEBA</xref></stentry>
+        </strow>
+
+        <strow>
+          <stentry>XDR (Extended Detection and Response)</stentry>
+
+          <stentry>XDR brings together data, alerts, and controls from multiple security tools across cloud, campus, and remote systems into one central view. It helps busy security teams work more efficiently by breaking down tool silos and automating responses across different stages of an attack.</stentry>
+          
+          <stentry><xref format="html"
+          href="https://www.ibm.com/think/topics/xdr"
+          scope="external">XDR</xref></stentry>
+        </strow>
+      </simpletable></section>
+  </refbody>
+</reference>

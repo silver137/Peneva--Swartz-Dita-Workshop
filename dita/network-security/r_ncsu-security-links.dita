@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN"
-"task.dtd">
-<task id="r_ncsu-security-links.dita">
-  <title>Report an Incident at NC State</title>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN"
+"reference.dtd">
+<reference id="r_ncsu-security-links.dita">
+  <title>NC State Network Security Links</title>
 
-  <shortdesc>Follow these steps to report an incident that happened at NC
-  State on through its networks.</shortdesc>
+  <shortdesc>Use these links to access additional information and resources on how NC State keeps networks safe and educates others.</shortdesc>
 
   <prolog>
     <author>Makayla Muñoz</author>
@@ -14,4 +13,31 @@
       <copyrholder>NC State University</copyrholder>
     </copyright>
   </prolog>
-</task>
+
+  <refbody>
+    <section><title>Links</title>
+    <simpletable>
+        <sthead>
+          <stentry>Source</stentry>
+
+          <stentry>Link</stentry>
+        </sthead>
+
+        <strow>
+          <stentry>NC State</stentry>
+
+          <stentry><xref format="html"
+          href="https://cybersecurity.ncsu.edu/information-security-program/governance-strategy-and-roadmaps/"
+          scope="external">Governance, Strategy, and Roadmaps</xref></stentry>
+        </strow>
+
+        <strow>
+          <stentry>NC State</stentry>
+
+          <stentry><xref format="html"
+          href="https://cybersecurity.ncsu.edu/information-security-program/information-security-framework/"
+          scope="external">Information Security Framework</xref></stentry>
+        </strow>
+      </simpletable></section>
+  </refbody>
+</reference>
