@@ -228,7 +228,6 @@
     <relrow>
       <relcell>
         <topicref href="network-security/c_what-is-network-security.dita" type="concept"/>
-        <topicref href="network-security/c_report-an-incident-network-security.dita" type="concept"/>
       </relcell>
       <relcell>
         <topicref href="network-security/t_how-to-stay-safe-on-networks.dita" type="task"/>
