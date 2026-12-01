@@ -16,19 +16,19 @@
     </context>
     <steps>
       <step>
-        <cmd>Contact the NC State Help Desk 24/7 by calling 919-515-4357 (HELP), or submit an IT Service Portal request or email help@ncsu.edu with your availability Monday through Friday from 8 a.m. to 5 p.m. to schedule a Google Meet or Zoom verification meeting.</cmd>
+        <cmd>Contact the NC State Help Desk 24/7 by calling 919-515-4357 (HELP), submit an IT Service Portal request, or email help@ncsu.edu with your availability Monday through Friday from 8 a.m. to 5 p.m. to schedule a Google Meet or Zoom verification meeting.</cmd>
       </step>
       <step>
         <cmd>Sign in to the NC State login prompt with your Unity ID and password.</cmd>
       </step>
       <step>
-        <cmd>Select "Other options" or "Enter a Passcode" if Duo automatically sends a push notification (or enter the bypass code directly into the "Second password" field if logging into the VPN).</cmd>
+        <cmd>Select <uicontrol>Other options</uicontrol> or <uicontrol>Enter a Passcode</uicontrol> if Duo automatically sends a push notification (or enter the bypass code directly into the <uicontrol>Second password</uicontrol> field if logging into the VPN).</cmd>
       </step>
       <step>
-        <cmd>Select Bypass code, enter your bypass code in the "Bypass code" field, and select "Verify".</cmd>
+        <cmd>Select Bypass code, enter your bypass code in the <uicontrol>Bypass code</uicontrol> field, and select <uicontrol>Verify</uicontrol>.</cmd>
       </step>
       <step>
-        <cmd>When prompted, select "Yes, this is my device" if you are on your own device, or select "No, other people use this device" if you are on a shared computer such as a library workstation.</cmd>
+        <cmd>When prompted, select <uicontrol>Yes, this is my device</uicontrol> if you are on your own device, or select <uicontrol>No, other people use this device</uicontrol> if you are on a shared computer such as a library workstation.</cmd>
       </step>
     </steps>
   </taskbody>

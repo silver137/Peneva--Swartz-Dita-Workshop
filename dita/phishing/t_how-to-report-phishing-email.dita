@@ -27,7 +27,7 @@
       <step>
         <cmd>Notify NC State OIT if you need assistance or suspect targeted campus activity.</cmd>
         <info>
-          <p>If you have questions about a suspicious message or cannot use Gmail's built-in button, contact the NC State Help Desk at <b>919-515-HELP (4357)</b>, submit a request through the NC State IT Service Portal, or send details to <b>phishing@ncsu.edu</b>.</p>
+          <p>If you have questions about a suspicious message or cannot use Gmail's built-in button, contact the NC State Help Desk at <b>919-515-4357 (HELP)</b>, submit a request through the NC State IT Service Portal, or send details to <b>phishing@ncsu.edu</b>.</p>
         </info>
       </step>
 
@@ -41,7 +41,7 @@
       <step>
         <cmd>Take immediate action if you clicked a link or entered your credentials.</cmd>
         <info>
-          <p>If you entered your Unity password on a suspicious page or downloaded an unknown file, immediately change your Unity password, disconnect the device from the network if malware is suspected, and call the NC State Help Desk at <b>919-515-HELP (4357)</b>.</p>
+          <p>If you entered your Unity password on a suspicious page or downloaded an unknown file, immediately change your Unity password, disconnect the device from the network if malware is suspected, and call the NC State Help Desk at <b>919-515-4357 (HELP)</b>.</p>
         </info>
       </step>
     </steps>

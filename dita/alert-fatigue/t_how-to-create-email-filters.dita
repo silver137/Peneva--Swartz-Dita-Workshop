@@ -18,16 +18,16 @@
        <cmd>In Gmail, locate the search bar at the top of the window; then, select Show search options.</cmd>
      </step>
       <step>
-       <cmd>In the From section, write ‘“help@ncsu.edu” to filter emails from OIT.</cmd>
+       <cmd>In the <uicontrol>From</uicontrol> section, write <b>help@ncsu.edu</b> to filter emails from OIT.</cmd>
      </step>
       <step>
-       <cmd>Select Create filter.</cmd>
+       <cmd>Select <uicontrol>Create filter</uicontrol>.</cmd>
      </step>
       <step>
-       <cmd>In the checklist, select “Star it”, “Never send it to Spam”, and “Always mark it as important”.</cmd>
+       <cmd>In the checklist, select <uicontrol>Star it</uicontrol>, <uicontrol>Never send it to Spam</uicontrol>, and <uicontrol>Always mark it as important</uicontrol>.</cmd>
      </step>
       <step>
-       <cmd>Select Create filter.</cmd>
+       <cmd>Select <uicontrol>Create filter</uicontrol>.</cmd>
      </step>
    </steps>
  </taskbody>

@@ -15,15 +15,15 @@
    <context><p>One of the simplest precautions you can take to avoid outdated software is updating your operating systems.</p></context>
    <steps>
      <step>
-       <cmd>Select Start.</cmd>
+       <cmd>Select <uicontrol>Start</uicontrol>.</cmd>
      </step>
      <step>
-       <cmd>Select Settings.</cmd>
+       <cmd>Select <uicontrol>Settings</uicontrol>.</cmd>
      </step>
      <step>
-       <cmd>Select Windows Update if available; if not, your system is up-to-date.</cmd>
+       <cmd>Select <uicontrol>Windows Update</uicontrol> if available; if not, your system is up-to-date.</cmd>
        <info><note conref="t_how-to-update-mac-operating-system.dita#t_how-to-update-mac-operating-systems/upload_note"/></info>
-       <info><note>Click “Get the latest updates as soon as they are available” to turn on or off automatic updates.</note></info>
+       <info><note>Click <uicontrol>Get the latest updates as soon as they are available</uicontrol> to turn on or off automatic updates.</note></info>
      </step>
    </steps>
  </taskbody>

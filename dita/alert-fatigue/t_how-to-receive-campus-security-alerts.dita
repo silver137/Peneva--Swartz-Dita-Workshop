@@ -3,7 +3,7 @@
 "generalTask.dtd">
 <task id="t_how-to-receive-campus-security-alerts">
  <title>Receive Campus Security Alerts</title>
- <shortdesc>Receive high-priority alerts by opting-in for campus security notifications..</shortdesc>
+ <shortdesc>Receive high-priority alerts by opting-in for campus security notifications.</shortdesc>
   <prolog>
     <author>Spencer Davis</author>
     <copyright>
@@ -12,25 +12,25 @@
     </copyright>
   </prolog>
  <taskbody>
-   <context><p>You must consider opting-in for WolfAlert Messages to receive high-priority notifications from NC State through quick and concise text messages.</p></context>
+   <context><p>Consider opting-in for WolfAlert Messages to receive high-priority notifications from NC State through quick and concise text messages.</p></context>
    <steps>
       <step>
        <cmd>Sign into MyPack Portal with your Unity ID and Password.</cmd>
      </step>
       <step audience="students">
-       <cmd>Select the “For Students” tab.</cmd>
+       <cmd>Select the <uicontrol>For Students</uicontrol> tab.</cmd>
      </step>
       <step audience="staff faculty">
-       <cmd> Select the “Employee Self-Service” tab. </cmd>
+       <cmd> Select the <uicontrol>Employee Self-Service</uicontrol> tab. </cmd>
      </step>
       <step>
-       <cmd>Locate the Personal Information group.</cmd>
+       <cmd>Locate the <uicontrol>Personal Information</uicontrol> group.</cmd>
      </step>
       <step>
-       <cmd>Locate the Contact Information tab, then select Phone. / Select Phone Numbers. </cmd>
+       <cmd>Locate the <uicontrol>Contact Details</uicontrol> tab, then select <uicontrol>Add Phone</uicontrol>. </cmd>
      </step>
       <step>
-       <cmd>Enter your cell phone number and area code, then select Save.</cmd>
+       <cmd>Enter your phone type, country code (e.g. +1), and cell phone number, then select <uicontrol>Save</uicontrol>.</cmd>
      </step>
    </steps>
  </taskbody>

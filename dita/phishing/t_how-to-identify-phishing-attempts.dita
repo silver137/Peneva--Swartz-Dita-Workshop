@@ -28,7 +28,7 @@
         <cmd>Watch for classic phishing red flags, including a false sense of urgency, unexpected messages, offers that are too good to be true, generic greetings, and typos.</cmd>
       </step>
       <step>
-        <cmd>Report suspicious messages via Gmail's Report phishing button, by emailing phishing@ncsu.edu, or by contacting the NC State Help Desk at 919-515-HELP (4357).</cmd>
+        <cmd>Report suspicious messages via Gmail's <uicontrol>Report phishing</uicontrol> button, by emailing <b>phishing@ncsu.edu</b>, or by contacting the NC State Help Desk at <b>919-515-4357 (HELP)</b>.</cmd>
       </step>
     </steps>
   </taskbody>

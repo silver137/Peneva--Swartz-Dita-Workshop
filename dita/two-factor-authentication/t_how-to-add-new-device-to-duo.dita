@@ -22,10 +22,10 @@
         <cmd>Sign in with Duo using a device already enrolled in Duo, by calling the NC State Help Desk at 919-515-4357 for a bypass code, or by visiting the OIT Walk-in Center.</cmd>
       </step>
       <step>
-        <cmd>Select the Add a device tile.</cmd>
+        <cmd>Select the <uicontrol>Add a device</uicontrol> tile.</cmd>
       </step>
       <step>
-        <cmd>Select the type of device you are enrolling: choose Duo Mobile for a phone or tablet, or choose Security key for a hardware key.</cmd>
+        <cmd>Select the type of device you are enrolling: choose <uicontrol>Duo Mobile</uicontrol> for a phone or tablet, or choose <uicontrol>Security key</uicontrol> for a hardware key.</cmd>
       </step>
       <step>
         <cmd>Follow the on-screen instructions to finish enrolling your device.</cmd>

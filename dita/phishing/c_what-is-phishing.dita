@@ -11,7 +11,7 @@
     </copyright>
   </prolog>
   <conbody>
-    <p>According to the Cybersecurity and Infrastructure Security Agency (CISA) and the National Institute of Standards and Technology (NIST), <b>phishing</b> uses deceptive emails, text messages, phone calls, or shared documents to trick recipients into clicking malicious links, opening infected attachments, or revealing sensitive information such as Unity passwords and Duo two-factor authentication (2FA) codes.</p>
+    <p>According to the Cybersecurity and Infrastructure Security Agency (CISA) and the National Institute of Standards and Technology (NIST), <b><term>phishing</term></b> uses deceptive emails, text messages, phone calls, or shared documents to trick recipients into clicking malicious links, opening infected attachments, or revealing sensitive information such as Unity passwords and Duo two-factor authentication (2FA) codes.</p>
 
     <section>
       <title>Common Types of Phishing</title>

@@ -4,8 +4,8 @@
 <task id="t_how-to-update-mac-operating-systems">
   <title>Update Mac Operating System</title>
   <shortdesc>Update Mac operating system by searching for available updates in
-  system settings. Mac defines the terms “update” for minor revisions and
-  “upgrade” for major improvements. Both are important to accept and have the
+  system settings. Mac defines the terms <b>update</b> for minor revisions and
+  <b>upgrade</b> for major improvements. Both are important to accept and have the
   exact same process.</shortdesc>
   <prolog>
     <author>Spencer Davis</author>
@@ -19,18 +19,18 @@
     software is updating your operating systems.</p></context>
     <steps>
       <step>
-        <cmd>Open System Settings.</cmd>
+        <cmd>Open <uicontrol>System Settings</uicontrol>.</cmd>
       </step>
       <step>
-        <cmd>Find the General tab, then select Software Update.</cmd>
+        <cmd>Find the <uicontrol>General</uicontrol> tab, then select <uicontrol>Software Update</uicontrol>.</cmd>
       </step>
       <step>
-        <cmd>Select Update or Upgrade and a preferred time, if available; if
+        <cmd>Select <uicontrol>Update</uicontrol> or <uicontrol>Upgrade</uicontrol> and a preferred time, if available; if
         not, your system is up-to-date.</cmd>
         <info><note id="upload_note">Be sure to upload your files to the cloud
         or an external drive to ensure no data is lost during the
         update.</note></info>
-        <info><note>Click Automatic Updates at the bottom of the window to
+        <info><note>Click <uicontrol>Automatic Updates</uicontrol> at the bottom of the window to
         turn on or off automatic updates.</note></info>
       </step>
     </steps>

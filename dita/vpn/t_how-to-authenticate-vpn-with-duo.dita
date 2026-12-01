@@ -2,7 +2,7 @@
 <!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
 <task id="t_how-to-authenticate-vpn-with-duo">
   <title>Authenticate to the VPN With Duo</title>
-  <shortdesc>How can you authenticate to the VPN using Duo Push, SMS passcodes, bypass codes, and other approved authentication methods.</shortdesc>
+  <shortdesc>Authenticate to the VPN using Duo Push, SMS passcodes, bypass codes, and other approved authentication methods.</shortdesc>
   <prolog>
     <author>Denitsa Peneva</author>
     <copyright>
