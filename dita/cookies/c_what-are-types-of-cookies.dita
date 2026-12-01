@@ -83,7 +83,7 @@
 
     <p>A third-party cookie collects data about your online behavior and passes it on to advertisers for insightful advertising, enabling them to display targeted ads based on your activities.</p>
 
-    <p><b>Note:</b>Due to growing privacy concerns, major web browsers are phasing
+    <p><b>Note:</b> Due to growing privacy concerns, major web browsers are phasing
       out support for third-party cookies. Some browsers, like Safari and
       Firefox, already block them by default. However, many websites still
       rely on third-party cookies, and some companies are exploring
@@ -95,7 +95,7 @@
     after you’ve deleted your browser cookies. This is because they’re often
     stored in multiple locations, including Flash Local Shared Objects, HTML5
     Web Storage, and other browser plugins.
-    <p><b>Note:</b>Supercookies raise
+    <p><b>Note:</b> Supercookies raise
     significant privacy concerns because they can track your browsing activity
     across multiple websites and devices, making it challenging to maintain
     your online privacy.</p></li>
