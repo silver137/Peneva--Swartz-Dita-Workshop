@@ -18,23 +18,23 @@
   <conbody>
     <p>Network security protects networks and the data they carry from
     unauthorized access, misuse, and cyberattacks. It ensures systems remain
-    confidential, available, and trustworthy across all digital environments.
-    Its features are:</p>
+    confidential, available, and trustworthy across all digital environments.</p>
+    <p>Features include:</p>
     <ul>
       <li>
-        Prevents unauthorized access and cyber threats
+        Preventing unauthorized access and cyber threats.
       </li>
 
       <li>
-        Protects data integrity, confidentiality, and availability 
+        Protecting data integrity, confidentiality, and availability. 
       </li>
 
       <li>
-        Uses layered security controls across devices, users, and systems
+        Using layered security controls across devices, users, and systems.
       </li>
 
       <li>
-        Ensures safe communication and reliable network operations 
+        Ensuring safe communication and reliable network operations.
       </li>
     </ul>
   </conbody>
