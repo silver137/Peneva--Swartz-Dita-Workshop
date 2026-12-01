@@ -19,38 +19,39 @@
     <p>NC State uses a variety of Google products on campus, including
     every student’s official NC State email address. Google collects and uses
     cookies when you use their products in several different ways.</p>
-
-    <p><b>Functionality:</b> Deliver and maintain Google services</p>
+<ul>
+    <li><b>Functionality:</b> Deliver and maintain Google services
     <ul>
       <li>Remembering choices and preferences</li>
       <li>Staying in your set language</li>
       <li>Storing information relating to your session (e.g. the items in your shopping cart)</li>
       <li>Enabling features or performing tasks you requested</li>
       <li>Product optimizations that help maintain and improve that service</li>
-    </ul>
-    <p><b>Security:</b> Protect you as you interact with a service</p>
+    </ul></li>
+    <li><b>Security:</b> Protect you as you interact with a service
     <ul>
       <li>Authenticating users</li>
       <li>Protecting against spam, fraud, and abuse</li>
       <li>Tracking outages</li>
-    </ul>
-    <p><b>Analytics:</b> Understand how you interact with a particliar service.</p>
+    </ul></li>
+    <li><b>Analytics:</b> Understand how you interact with a particliar service.
     <ul>
       <li>Measure audience engagement and site statistics</li>
-    </ul>
-    <p><b>Advertising:</b> Serve, render, and personalize ads</p>
+    </ul></li>
+    <li><b>Advertising:</b> Serve, render, and personalize ads
     <ul>
       <li>Limit the number of times an ad is shown to a user</li>
       <li>Muting ads you have chosen to stop seeing</li>
       <li>Delivering and measuring the effectiveness of ads</li>
-    </ul>
-    <p><b>Personalization:</b> Show you personalized content</p>
+    </ul></li>
+    <li><b>Personalization:</b> Show you personalized content
     <ul>
       <li>Providing personalized content and features according to user settings</li>
       <li>Relevant reslits and recommendations</li>
       <li>Customizing YouTube homepage</li>
       <li>Ads tailored to your interests</li>
-    </ul>
+    </ul></li>
+</ul>
     </section>
     
   <section>
