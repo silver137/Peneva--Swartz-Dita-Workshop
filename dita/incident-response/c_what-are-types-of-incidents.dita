@@ -4,7 +4,7 @@
 <concept id="c_types-of-incidents">
   <title>Types of Incidents</title>
 
-  <shortdesc>Possible incidents that need to be reported.</shortdesc>
+  <shortdesc>Types of incidents that faculty, staff, and students should report to NC State's OIT.</shortdesc>
 
   <prolog>
     <author>Makayla Muñoz</author>
@@ -15,32 +15,31 @@
   </prolog>
 
   <conbody>
-    <p>This page explains how anyone in the campus community can report
-    a suspected cybersecurity incident, which can involve one or more of the
-    following types:</p>
 
-    <p>Potential unauthorized disclosure or alteration of:</p>
+    <ul>
+    <li>Incidents can include the potential unauthorized disclosure or alteration of:</li>
     <ul><li>University data
     that is not routinely made available to the general public; for example,
     employee evaluations.</li> <li>Data that the university is legally or
     contractually bound to protect, such as social security numbers, credit
     card numbers, or certain research data.</li></ul>
 
-    <p>Loss or theft of computers, electronic storage devices or media
-    containing any of the following:</p>
+    <li>Loss or theft of computers, electronic storage devices or media
+    containing any of the following:</li>
     <ul><li>University data that is not routinely
     made available to the general public.</li> <li>Data that the university is
     legally or contractually bound to protect.</li></ul>
 
-    <p>Inappropriate content on a university web page, whether accessed
-    directly or via pop-up:</p>
+    <li>Inappropriate content on a university web page, whether accessed
+    directly or via pop-up:</li>
     <ul><li>Advertising for a non-educational commercial
     product; for example, an online pharmacy</li> <li>Pornographic material
     </li></ul>
 
-    <p>Distribution of viruses or malicious software from a device or computer
-    on the university network</p>
+    <li>Distribution of viruses or malicious software from a device or computer
+    on the university network</li>
 
-    <p>Criminal Activity</p>
+    <li>Criminal Activity</li>
+    </ul>
   </conbody>
 </concept>
