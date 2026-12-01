@@ -17,8 +17,8 @@
 
   <taskbody>
     <context>
-      <note>If your payment method is saved in Google Wallet, you must edit or
-      delete it in Google Wallet.</note>
+      <p><b>Note:</b>If your payment method is saved in Google Wallet, you must edit or
+      delete it in Google Wallet.</p>
     </context>
 
     <steps>
@@ -31,9 +31,7 @@
       <step>
         <cmd>Turn <uicontrol>Save and fill</uicontrol> on or off under each
         category.</cmd>
-        <info>
-          <p>This allows you to turn autofill off completely.</p>
-        </info>
+          <stepresult>This allows you to turn autofill off completely.</stepresult>
       </step>
 
       <step>
@@ -50,8 +48,8 @@
             <chdesc>
               <p>At the top right of the info type, select
               <uicontrol>Add</uicontrol>.</p>
-              <note>Some menus have additional options and info types to choose
-              from.</note>
+              <p><b>Note:</b>Some menus have additional options and info types to choose
+              from.</p>
             </chdesc>
           </chrow>
 
